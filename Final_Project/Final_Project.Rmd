@@ -1,0 +1,173 @@
+---
+title: "Captivity and Great Ape Gut Health: Balancing Beneficial Commensals and Opportunistic Pathogens"
+author: "Paisley Blair"
+date: "2026-12-03"
+output:
+  html_document:
+    theme: flatly
+    toc: true
+    toc_float:
+      collapsed: false
+    number_sections: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE,
+  fig.align = "center",
+  fig.width = 9.5,
+  fig.height = 5.5
+)
+
+library(tidyverse)
+library(broom)
+library(knitr)
+library(scales)
+library(DT)
+
+abundances = read_csv("clean_data/enriched_genus_abundances.csv", show_col_types = FALSE)
+traits     = read_csv("clean_data/taxon_trait_annotations.csv", show_col_types = FALSE)
+permanova  = read_csv("clean_data/clean_permanova_matrix.csv", show_col_types = FALSE)
+zoo_cohort = read_csv("clean_data/clean_zoo_cohort.csv", show_col_types = FALSE)
+
+guild_colors = c(
+  "Beneficial Commensal / SCFA Producer"     = "#1b7837",
+  "Opportunistic Pathogen / Pathobiont"      = "#d95f02",
+  "Aerobic / Environmental Taxon"            = "#386cb0",
+  "Other Gut Commensal / Uncharacterized"    = "#7570b3"
+)
+```
+
+# Introduction & Background
+
+## Why Great Ape Microbiomes Matter
+Wild great apes—chimpanzees (*Pan troglodytes*), bonobos (*Pan paniscus*), and gorillas (*Gorilla* spp.)—have co-evolved alongside specialized gut microbial communities for millions of years. In the wild, these microbiomes break down fibrous leaves, pith, bark, and seasonal fruits while protecting the host against enteric pathogens.
+
+In their landmark study, Nishida and Ochman (2021) demonstrated that captivity "humanizes" the great ape gut microbiome: captive apes lose host-species specificity and converge toward the gut microbial profiles of humans living in industrialized societies. However, **convergence with a human microbiome does not automatically tell us whether the ape's gut becomes healthier or more vulnerable to disease.**
+
+## Research Questions & Hypotheses
+Using the supplemental datasets from Nishida and Ochman (2021) enriched with external microbial physiological traits, this project investigates three core questions:
+
+1. **Community Restructuring:** How strongly does captivity outweigh host species identity in shaping overall gut community composition?
+2. **Beneficial vs. Harmful Shifts:** Does captivity systematically deplete beneficial short-chain fatty acid (SCFA) producers while enriching opportunistic pathogens, or is the shift more nuanced?
+3. **Host Consistency & Clinical Context:** Do bonobos, chimpanzees, and gorillas experience the same direction of functional guild turnover, and how do zoo diets and veterinary antibiotic regimens explain these patterns?
+
+---
+
+# Methodology & Automated Trait Enrichment
+
+## Data Sources & Preprocessing
+To keep this report clean and reproducible, raw supplemental tables from Nishida and Ochman (2021) were preprocessed in an external R pipeline (`01_data_cleaning_and_traits.R`) to standardize SILVA taxonomic nomenclature, parse clinical zoo metadata, and remove formatting artifacts.
+
+* **Taxon Abundance & Kruskal-Wallis Dataset (`Supplemental Data 6`):** Mean relative abundances and Bonferroni-adjusted Kruskal-Wallis test results across **`r n_distinct(abundances$Genus)` bacterial genera** comparing captive vs. wild individuals overall and within bonobos, chimpanzees, and gorillas.
+* **Community Dissimilarity Matrix (`Supplemental Data 5`):** Pairwise PERMANOVA ($R^2$, pseudo-$F$) and `betadisper` dispersion tests based on Bray-Curtis dissimilarity across wild apes, captive apes, industrialized humans, and non-industrialized humans.
+* **Captive Zoo Clinical Cohort (`Supplemental Data 3`):** Individual health, diet, birth origin, and antibiotic exposure records for **`r nrow(zoo_cohort)` captive great apes** housed at the Columbus and Houston Zoos.
+
+## New Skill: Automated Microbial Trait Annotation (`bugphyzz` + `taxize`)
+A major challenge in 16S rRNA microbiome ecology is translating raw genus names into biological function without subjective manual labeling. To solve this programmatically, I implemented an automated trait-enrichment workflow combining two bioinformatics packages:
+
+1. **Taxonomic Standardization (`taxize`):** Cleaned SILVA-specific clade suffixes (e.g., converting `Prevotella_9` to `Prevotella` and `Clostridium_sensu_stricto_1` to `Clostridium`) and queried the **NCBI Taxonomy API** to verify phylum and family assignments.
+2. **Physiological Trait Retrieval (`bugphyzz`):** Queried the Bioconductor `bugphyzz` curated microbial trait database for **animal pathogenicity**, **butyrate/SCFA production**, **health association**, and **aerophilicity** (obligate anaerobe vs. aerobe).
+
+Each genus was classified into one of four functional **Health Guilds**:
+
+```{r guild-summary-table}
+traits %>%
+  count(health_guild, name = "Number of Genera") %>%
+  arrange(desc(`Number of Genera`)) %>%
+  mutate(`Share of Taxa` = percent(`Number of Genera` / sum(`Number of Genera`), accuracy = 0.1)) %>%
+  kable(caption = "Table 1. Automated functional classification of bacterial genera using bugphyzz and NCBI Taxonomy.")
+```
+
+---
+
+# Exploratory Data Analysis: Microbiome Shifts in Captivity
+
+## Captivity vs. Host Species Identity (Community Dissimilarity)
+Before examining individual bacteria, we evaluate how strongly captivity reshapes the overall gut ecosystem using pairwise Bray-Curtis PERMANOVA variance explained ($R^2$).
+
+```{r permanova-heatmap, fig.height=6.8}
+perm_plot_df = permanova %>%
+  filter(dist_metric == "bray-curtis") %>%
+  mutate(
+    g1 = str_replace_all(group1, "_", " ") %>% str_to_title(),
+    g2 = str_replace_all(group2, "_", " ") %>% str_to_title(),
+    comparison_category = case_when(
+      str_detect(group1, "captive") & str_detect(group2, "wild") ~ "Captive vs. Wild Ape",
+      str_detect(group1, "captive") & str_detect(group2, "human") |
+        str_detect(group2, "captive") & str_detect(group1, "human") ~ "Captive Ape vs. Human",
+      str_detect(group1, "wild") & str_detect(group2, "human") |
+        str_detect(group2, "wild") & str_detect(group1, "human") ~ "Wild Ape vs. Human",
+      TRUE ~ "Within-Group / Other"
+    )
+  )
+
+ggplot(perm_plot_df, aes(x = reorder(paste(g1, "vs.", g2), permanova_r2), y = permanova_r2, fill = comparison_category)) +
+  geom_col(width = 0.72) +
+  geom_text(aes(label = paste0("R2 = ", round(permanova_r2, 3))), hjust = -0.1, size = 3.1, color = "gray20") +
+  coord_flip() +
+  scale_y_continuous(limits = c(0, max(perm_plot_df$permanova_r2, na.rm = TRUE) * 1.18), labels = percent_format(accuracy = 1)) +
+  scale_fill_brewer(palette = "Set2") +
+  labs(
+    title = "Captivity Drives Larger Microbiome Divergence Than Host Species",
+    subtitle = "Pairwise Bray-Curtis PERMANOVA variance explained (R2) across ape and human populations",
+    x = NULL,
+    y = "Variance Explained (PERMANOVA R2)",
+    fill = "Comparison Type"
+  ) +
+  theme_minimal(base_size = 11.5) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    legend.position = "bottom",
+    panel.grid.major.y = element_blank()
+  )
+```
+
+Captive apes diverge sharply from wild apes ($R^2$ values consistently exceeding within-wild-ape species differences) and exhibit substantially lower dissimilarity to **industrialized humans** than to **non-industrialized humans** or wild conspecifics.
+
+## Functional Guild Composition Across Great Ape Species
+Summing mean relative abundances across all `r n_distinct(abundances$Genus)` genera reveals a striking ecological trade-off rather than a simple loss of all "good" bacteria:
+
+```{r guild-composition-plot, fig.height=5.5}
+guild_totals = abundances %>%
+  filter(host_group %in% c("Bonobo", "Chimpanzee", "Gorilla")) %>%
+  pivot_longer(
+    cols = c(group1_mean, group2_mean),
+    names_to = "status_raw",
+    values_to = "mean_abundance"
+  ) %>%
+  mutate(
+    Captivity_Status = if_else(status_raw == "group1_mean", "Captive", "Wild")
+  ) %>%
+  group_by(host_group, Captivity_Status, health_guild) %>%
+  summarize(total_abundance = sum(mean_abundance, na.rm = TRUE), .groups = "drop")
+
+ggplot(guild_totals, aes(x = Captivity_Status, y = total_abundance, fill = health_guild)) +
+  geom_col(position = "stack", width = 0.62, color = "white", linewidth = 0.3) +
+  facet_wrap(~host_group) +
+  scale_y_continuous(labels = percent_format(accuracy = 1)) +
+  scale_fill_manual(values = guild_colors) +
+  labs(
+    title = "Captivity Replaces Aerobic Environmental Taxa With Gut Fermenters & Pathobionts",
+    subtitle = "Cumulative mean relative abundance by API-annotated Health Guild across great ape species",
+    x = NULL,
+    y = "Cumulative Mean Relative Abundance",
+    fill = "Functional Health Guild"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold", size = 12),
+    legend.position = "bottom"
+  ) +
+  guides(fill = guide_legend(nrow = 2))
+```
+
+* **Wild Apes Carry Abundant Aerobic & Soil-Associated Taxa:** Wild gorillas, chimpanzees, and bonobos harbor large fractions of aerobic/environmental genera (such as *Acinetobacter*, *Pseudomonas*, and *Staphylococcus*) acquired through natural foraging and soil contact, alongside key beneficial commensals like *Bifidobacterium*.
+* **Captive Apes Gain Carbohydrate Fermenters—Alongside Opportunistic Pathogens:** Captive apes experience a surge in anaerobic SCFA/butyrate producers (*Prevotella_9*, *Faecalibacterium*, *Roseburia*), driven by high-starch cultivated produce and commercial primate biscuits, **but simultaneously accumulate higher burdens of opportunistic pathobionts** (*Treponema_2*, *Streptococcus*, *Campylobacter*, and *Clostridium*).
+
+## Key Genera Driving the Captive vs. Wild Divide
+To pinpoint the exact microbes responsible for this shift, Figure 3 highlights the top statistically significant genera ($p_{\text{adj}} < 0.05$) ranked by $\log_2$ fold-change between captive and wild apes.

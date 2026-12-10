@@ -1,0 +1,255 @@
+Genus,query_taxon,db,ncbi_phylum,ncbi_family,animal_pathogen,pathogen_evidence,butyrate_producer,health_associated,aerophilicity,health_guild
+Acinetobacter,Acinetobacter,ncbi,Pseudomonadota,Moraxellaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Bifidobacterium,Bifidobacterium,ncbi,Actinomycetota,Bifidobacteriaceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Escherichia/Shigella,Escherichia,ncbi,Pseudomonadota,Enterobacteriaceae,TRUE,nas,NA,NA,aerobic/facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Prevotella_9,Prevotella,ncbi,Bacteroidota,Prevotellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Coriobacteriaceae_UCG-003,Coriobacteriaceae,ncbi,Actinomycetota,Coriobacteriaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Sarcina,Sarcina,ncbi,Bacillota,Clostridiaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Flexilinea,Flexilinea,ncbi,Chloroflexota,Anaerolineaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminobacter,Ruminobacter,ncbi,Pseudomonadota,Succinivibrionaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Bacteroides,Bacteroides,ncbi,Bacteroidota,Bacteroidaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Akkermansia,Akkermansia,ncbi,Verrucomicrobiota,Akkermansiaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Clostridium_sensu_stricto_1,Clostridium,ncbi,Bacillota,Clostridiaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Lactobacillus,Lactobacillus,ncbi,Bacillota,Lactobacillaceae,NA,NA,NA,NA,aerobic/anaerobic,Beneficial Commensal / SCFA Producer
+Treponema_2,Treponema,ncbi,Spirochaetota,Treponemataceae,TRUE,nas,NA,NA,aerobic/anaerobic,Opportunistic Pathogen / Pathobiont
+Clostridium_sensu_stricto_6,Clostridium,ncbi,Bacillota,Clostridiaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Succinivibrionaceae_UCG-001,Succinivibrionaceae,ncbi,Pseudomonadota,Succinivibrionaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Prevotella_2,Prevotella,ncbi,Bacteroidota,Prevotellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Staphylococcus,Staphylococcus,ncbi,Bacillota,Staphylococcaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Brevundimonas,Brevundimonas,ncbi,Pseudomonadota,Caulobacteraceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Faecalibacterium,Faecalibacterium,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Succinivibrio,Succinivibrio,ncbi,Pseudomonadota,Succinivibrionaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Blautia,Blautia,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Rikenellaceae_RC9_gut_group,Rikenellaceae,ncbi,Bacteroidota,Rikenellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Ruminococcus_2,Ruminococcus,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Fusobacterium,Fusobacterium,ncbi,Fusobacteriota,Fusobacteriaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Prevotella_7,Prevotella,ncbi,Bacteroidota,Prevotellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Anaerostipes,Anaerostipes,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Cerasicoccus,Cerasicoccus,ncbi,Verrucomicrobiota,Cerasicoccaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Alistipes,Alistipes,ncbi,Bacteroidota,Rikenellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Flavobacterium,Flavobacterium,ncbi,Bacteroidota,Flavobacteriaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Christensenellaceae_R-7_group,Christensenellaceae,ncbi,Bacillota,Christensenellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Kurthia,Kurthia,ncbi,Bacillota,Caryophanaceae,FALSE,nas,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-001,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Aerococcus,Aerococcus,ncbi,Bacillota,Aerococcaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Agathobacter,Agathobacter,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Pediococcus,Pediococcus,ncbi,Bacillota,Lactobacillaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Ruminococcus_1,Ruminococcus,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Ruminococcaceae_UCG-014,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+DNF00809,DNF00809,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Mogibacterium,Mogibacterium,ncbi,Bacillota,Anaerovoracaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-002,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Streptococcus,Streptococcus,ncbi,Bacillota,Streptococcaceae,NA,NA,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Enterococcus,Enterococcus,ncbi,Bacillota,Enterococcaceae,TRUE,nas,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Lachnospiraceae_NK3A20_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Saccharofermentans,Saccharofermentans,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lactococcus,Lactococcus,ncbi,Bacillota,Streptococcaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Dialister,Dialister,ncbi,Bacillota,Veillonellaceae,NA,NA,NA,NA,aerobic/anaerobic,Other Gut Commensal / Uncharacterized
+Subdoligranulum,Subdoligranulum,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Rhodococcus,Rhodococcus,ncbi,NA,NA,FALSE,nas,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Methanobrevibacter,Methanobrevibacter,ncbi,Methanobacteriota,Methanobacteriaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Catenibacterium,Catenibacterium,ncbi,Bacillota,Coprobacillaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Oribacterium,Oribacterium,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Stenotrophomonas,Stenotrophomonas,ncbi,Pseudomonadota,Lysobacteraceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Lachnospiraceae_ND3007_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Chishuiella,Chishuiella,ncbi,Bacteroidota,Weeksellaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Holdemanella,Holdemanella,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Erysipelotrichaceae_UCG-003,Erysipelotrichaceae,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Romboutsia,Romboutsia,ncbi,Bacillota,Peptostreptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Prevotellaceae_UCG-001,Prevotellaceae,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Chryseobacterium,Chryseobacterium,ncbi,Bacteroidota,Weeksellaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Collinsella,Collinsella,ncbi,Actinomycetota,Coriobacteriaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Erysipelotrichaceae_UCG-004,Erysipelotrichaceae,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+XBB1006,XBB1006,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Senegalimassilia,Senegalimassilia,ncbi,Actinomycetota,Coriobacteriaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Tetragenococcus,Tetragenococcus,ncbi,Bacillota,Enterococcaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Megamonas,Megamonas,ncbi,Bacillota,Selenomonadaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Nocardioides,Nocardioides,ncbi,Actinomycetota,Nocardioidaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Phascolarctobacterium,Phascolarctobacterium,ncbi,Bacillota,Acidaminococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Anaerovibrio,Anaerovibrio,ncbi,Bacillota,Selenomonadaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Megasphaera,Megasphaera,ncbi,Bacillota,Veillonellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Prevotella_1,Prevotella,ncbi,Bacteroidota,Prevotellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Solobacterium,Solobacterium,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Acetitomaculum,Acetitomaculum,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Catenisphaera,Catenisphaera,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-005,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+CAG-873,CAG-873,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Lysinibacillus,Lysinibacillus,ncbi,Bacillota,Bacillaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Alloprevotella,Alloprevotella,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Peptoclostridium,Peptoclostridium,ncbi,Bacillota,Peptoclostridiaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Klebsiella,Klebsiella,ncbi,Pseudomonadota,Enterobacteriaceae,NA,NA,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Ruminiclostridium_5,Ruminiclostridium,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Anaeroplasma,Anaeroplasma,ncbi,Mycoplasmatota,Anaeroplasmataceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lachnospira,Lachnospira,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Corynebacterium,Corynebacterium,ncbi,Actinomycetota,Corynebacteriaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Fusicatenibacter,Fusicatenibacter,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Comamonas,Comamonas,ncbi,Pseudomonadota,Comamonadaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Candidatus_Methanogranum,Methanogranum,ncbi,Thermoplasmatota,Methanomassiliicoccaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Paraprevotella,Paraprevotella,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-008,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Veillonella,Veillonella,ncbi,Bacillota,Veillonellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium,Rhizobium,ncbi,Pseudomonadota,Rhizobiaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-009,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Pseudomonas,Pseudomonas,ncbi,Pseudomonadota,Pseudomonadaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Fibrobacter,Fibrobacter,ncbi,Fibrobacterota,Fibrobacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-002,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Barnesiella,Barnesiella,ncbi,Bacteroidota,Barnesiellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Libanicoccus,Libanicoccus,ncbi,Actinomycetota,Atopobiaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Dorea,Dorea,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Parabacteroides,Parabacteroides,ncbi,Bacteroidota,Tannerellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminiclostridium_6,Ruminiclostridium,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Sphingopyxis,Sphingopyxis,ncbi,Pseudomonadota,Sphingopyxidaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_NK4A136_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Dietzia,Dietzia,ncbi,Actinomycetota,Dietziaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Devosia,Devosia,ncbi,Pseudomonadota,Devosiaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Roseburia,Roseburia,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Coprococcus_2,Coprococcus,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Elusimicrobium,Elusimicrobium,ncbi,Elusimicrobiota,Elusimicrobiaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Sphaerochaeta,Sphaerochaeta,ncbi,Spirochaetota,Sphaerochaetaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Novosphingobium,Novosphingobium,ncbi,Pseudomonadota,Sphingomonadaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Weissella,Weissella,ncbi,Bacillota,Lactobacillaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Olsenella,Olsenella,ncbi,Actinomycetota,Atopobiaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Ruminococcaceae_NK4A214_group,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Intestinibacter,Intestinibacter,ncbi,Bacillota,Peptostreptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Rummeliibacillus,Rummeliibacillus,ncbi,Bacillota,Caryophanaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Cellvibrio,Cellvibrio,ncbi,Pseudomonadota,Cellvibrionaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Acidaminococcus,Acidaminococcus,ncbi,Bacillota,Acidaminococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Mitsuokella,Mitsuokella,ncbi,Bacillota,Selenomonadaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Sphingobacterium,Sphingobacterium,ncbi,Bacteroidota,Sphingobacteriaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+CAG-352,CAG-352,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Sutterella,Sutterella,ncbi,Pseudomonadota,Sutterellaceae,NA,NA,NA,NA,aerobic/anaerobic,Other Gut Commensal / Uncharacterized
+Erysipelothrix,Erysipelothrix,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Erysipelatoclostridium,Erysipelatoclostridium,ncbi,Bacillota,Coprobacillaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Lachnoclostridium,Lachnoclostridium,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Prevotellaceae_NK3B31_group,Prevotellaceae,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Tyzzerella_4,Tyzzerella,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Gemmobacter,Gemmobacter,ncbi,Pseudomonadota,Paracoccaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Solibacillus,Solibacillus,ncbi,Bacillota,Caryophanaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Tissierella,Tissierella,ncbi,Bacillota,Tissierellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Parasutterella,Parasutterella,ncbi,Pseudomonadota,Sutterellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Butyrivibrio,Butyrivibrio,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Desulfovibrio,Desulfovibrio,ncbi,Thermodesulfobacteriota,Desulfovibrionaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Turicibacter,Turicibacter,ncbi,Bacillota,Turicibacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_AC2044_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Butyricicoccus,Butyricicoccus,ncbi,Bacillota,Butyricicoccaceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Sphingorhabdus,Sphingorhabdus,ncbi,Pseudomonadota,Sphingorhabdaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Oscillospira,Oscillospira,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Cellulosilyticum,Cellulosilyticum,ncbi,Bacillota,Cellulosilyticaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Family_XIII_AD3011_group,Family_XIII,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Terrisporobacter,Terrisporobacter,ncbi,Bacillota,Peptostreptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Haemophilus,Haemophilus,ncbi,Pseudomonadota,Pasteurellaceae,TRUE,nas,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Family_XIII_UCG-001,Family_XIII,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Coprococcus_3,Coprococcus,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Coprobacter,Coprobacter,ncbi,Bacteroidota,Barnesiellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Prevotellaceae_UCG-004,Prevotellaceae,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+BD1-7_clade,BD1-7,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Timonella,Timonella,ncbi,Actinomycetota,NA,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+CAG-56,CAG-56,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Leadbetterella,Leadbetterella,ncbi,Bacteroidota,Leadbetterellaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Caulobacter,Caulobacter,ncbi,Pseudomonadota,Caulobacteraceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+dgA-11_gut_group,dgA-11,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-013,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+DTU089,DTU089,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Tyzzerella_3,Tyzzerella,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Campylobacter,Campylobacter,ncbi,Campylobacterota,Campylobacteraceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Marvinbryantia,Marvinbryantia,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Caryophanon,Caryophanon,ncbi,Bacillota,Caryophanaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Ruminiclostridium_9,Ruminiclostridium,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Erysipelotrichaceae_UCG-006,Erysipelotrichaceae,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Corynebacterium_1,Corynebacterium,ncbi,Actinomycetota,Corynebacteriaceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Arcobacter,Arcobacter,ncbi,Campylobacterota,Arcobacteraceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Odoribacter,Odoribacter,ncbi,Bacteroidota,Odoribacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Oceanobacter,Oceanobacter,ncbi,Pseudomonadota,Oceanospirillaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Aquabacterium,Aquabacterium,ncbi,Pseudomonadota,Sphaerotilaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Prevotellaceae_UCG-003,Prevotellaceae,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-010,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Hafnia-Obesumbacterium,Hafnia,ncbi,Pseudomonadota,Hafniaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Perlucidibaca,Perlucidibaca,ncbi,Pseudomonadota,Perlucidibacaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Aeromicrobium,Aeromicrobium,ncbi,Actinomycetota,Nocardioidaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Citrobacter,Citrobacter,ncbi,Pseudomonadota,Enterobacteriaceae,TRUE,nas,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Sphingomonas,Sphingomonas,ncbi,Pseudomonadota,Sphingomonadaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Taibaiella,Taibaiella,ncbi,Bacteroidota,Chitinophagaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Methanocorpusculum,Methanocorpusculum,ncbi,Methanobacteriota,Methanocorpusculaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Methanosphaera,Methanosphaera,ncbi,Methanobacteriota,Methanobacteriaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Vitreoscilla,Vitreoscilla,ncbi,Pseudomonadota,Neisseriaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Asteroleplasma,Asteroleplasma,ncbi,Mycoplasmatota,Anaeroplasmataceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Fluviicola,Fluviicola,ncbi,Bacteroidota,Crocinitomicaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Fournierella,Fournierella,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Pseudobutyrivibrio,Pseudobutyrivibrio,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Anaerosporobacter,Anaerosporobacter,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Prevotella,Prevotella,ncbi,Bacteroidota,Prevotellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Lachnospiraceae_FCS020_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+UBA1819,UBA1819,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Niabella,Niabella,ncbi,Bacteroidota,Chitinophagaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Shuttleworthia,Shuttleworthia,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Anaerocolumna,Anaerocolumna,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Verrucomicrobium,Verrucomicrobium,ncbi,Verrucomicrobiota,Verrucomicrobiaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Rhabdobacter,Rhabdobacter,ncbi,Bacteroidota,Cytophagaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Mycobacterium,Mycobacterium,ncbi,Actinomycetota,Mycobacteriaceae,FALSE,nas,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-003,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Z20,Z20,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+GCA-900066575,GCA-900066575,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Denitrobacterium,Denitrobacterium,ncbi,Actinomycetota,Eggerthellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Peptococcus,Peptococcus,ncbi,Bacillota,Peptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Oscillibacter,Oscillibacter,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Phoenicibacter,Phoenicibacter,ncbi,Actinomycetota,Eggerthellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Arthrobacter,Arthrobacter,ncbi,Actinomycetota,Micrococcaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Pirellula,Pirellula,ncbi,Planctomycetota,Pirellulaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Ottowia,Ottowia,ncbi,Pseudomonadota,Comamonadaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Viridibacillus,Viridibacillus,ncbi,Bacillota,Caryophanaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Leucobacter,Leucobacter,ncbi,Actinomycetota,Microbacteriaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Bilophila,Bilophila,ncbi,Thermodesulfobacteriota,Desulfovibrionaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Paraclostridium,Paraclostridium,ncbi,Bacillota,Peptostreptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-012,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_NC2004_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Tyzzerella,Tyzzerella,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Candidatus_Soleaferrea,Soleaferrea,ncbi,Bacillota,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Anaerobium,Anaerobium,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Paenibacillus,Paenibacillus,ncbi,Bacillota,Paenibacillaceae,TRUE,nas,NA,NA,aerobic/facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Ruminococcaceae_UCG-003,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Incertae_Sedis,Incertae_Sedis,ncbi,NA,NA,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Ketogulonicigenium,Ketogulonicigenium,ncbi,Pseudomonadota,Roseobacteraceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Acholeplasma,Acholeplasma,ncbi,Mycoplasmatota,Acholeplasmataceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Prevotellaceae_Ga6A1_group,Prevotellaceae,ncbi,Bacteroidota,Prevotellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-001,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Paeniclostridium,Paeniclostridium,ncbi,Bacillota,Peptostreptococcaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Hungatella,Hungatella,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Slackia,Slackia,ncbi,Actinomycetota,Eggerthellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Moheibacter,Moheibacter,ncbi,Bacteroidota,Weeksellaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-009,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-004,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Aquamicrobium,Aquamicrobium,ncbi,Pseudomonadota,Phyllobacteriaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Lachnoclostridium_12,Lachnoclostridium,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Butyricimonas,Butyricimonas,ncbi,Bacteroidota,Odoribacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Vagococcus,Vagococcus,ncbi,Bacillota,Enterococcaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Morganella,Morganella,ncbi,Pseudomonadota,Morganellaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Schwartzia,Schwartzia,ncbi,Bacillota,Selenomonadaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Xylophilus,Xylophilus,ncbi,Pseudomonadota,NA,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Intestinimonas,Intestinimonas,ncbi,Bacillota,NA,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Oxalobacter,Oxalobacter,ncbi,Pseudomonadota,Oxalobacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Dehalobacterium,Dehalobacterium,ncbi,Bacillota,Peptococcaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Sellimonas,Sellimonas,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Negativibacillus,Negativibacillus,ncbi,Bacillota,NA,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Coprococcus_1,Coprococcus,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Beneficial Commensal / SCFA Producer
+Eggerthella,Eggerthella,ncbi,Actinomycetota,Eggerthellaceae,TRUE,nas,NA,NA,anaerobic,Opportunistic Pathogen / Pathobiont
+Candidatus_Methanomethylophilus,Methanomethylophilus,ncbi,Thermoplasmatota,Methanomethylophilaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Enterorhabdus,Enterorhabdus,ncbi,Actinomycetota,Eggerthellaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Coprobacillus,Coprobacillus,ncbi,Bacillota,Coprobacillaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Flavonifractor,Flavonifractor,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_UCG-010,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Caproiciproducens,Caproiciproducens,ncbi,Bacillota,Acutalibacteraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Micrococcus,Micrococcus,ncbi,Actinomycetota,Micrococcaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Alicycliphilus,Alicycliphilus,ncbi,Pseudomonadota,Comamonadaceae,NA,NA,NA,NA,facultatively anaerobic,Other Gut Commensal / Uncharacterized
+Ochrobactrum,Ochrobactrum,ncbi,Pseudomonadota,Brucellaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Ruminococcaceae_UCG-004,Ruminococcaceae,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Helicobacter,Helicobacter,ncbi,Campylobacterota,Helicobacteraceae,TRUE,nas,NA,NA,aerobic,Opportunistic Pathogen / Pathobiont
+Pseudorhodobacter,Pseudorhodobacter,ncbi,Pseudomonadota,Paracoccaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
+Adlercreutzia,Adlercreutzia,ncbi,Actinomycetota,Eggerthellaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Anaerofilum,Anaerofilum,ncbi,Bacillota,Oscillospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Lachnospiraceae_NK4B4_group,Lachnospiraceae,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Syntrophococcus,Syntrophococcus,ncbi,Bacillota,Lachnospiraceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Faecalitalea,Faecalitalea,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Candidatus_Stoquefichus,Stoquefichus,ncbi,Bacillota,Erysipelotrichaceae,NA,NA,NA,NA,NA,Other Gut Commensal / Uncharacterized
+Leuconostoc,Leuconostoc,ncbi,Bacillota,Lactobacillaceae,TRUE,nas,NA,NA,facultatively anaerobic,Opportunistic Pathogen / Pathobiont
+Cetobacterium,Cetobacterium,ncbi,Fusobacteriota,Fusobacteriaceae,NA,NA,NA,NA,anaerobic,Other Gut Commensal / Uncharacterized
+Delftia,Delftia,ncbi,Pseudomonadota,Comamonadaceae,NA,NA,NA,NA,aerobic,Other Gut Commensal / Uncharacterized
